@@ -1,6 +1,8 @@
 # Streamlit Dataset Generator
 
 This app allows users to generate synthetic datasets using the Faker Python library via a Streamlit web interface.
+App url as below:
+https://tush-data-generator.streamlit.app/
 
 ## Features
 - Input custom column names
@@ -37,3 +39,4 @@ This app allows users to generate synthetic datasets using the Faker Python libr
 ---
 
 Created for learning and prototyping purposes.
+
